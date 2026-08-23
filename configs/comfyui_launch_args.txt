@@ -1,0 +1,5 @@
+# 单卡 H3 视频实例（8111）标准启动参数
+# 用法：<comfyui 根目录的 python> main.py <参数>；sqlite db 路径填你机器上的绝对路径
+# --enable-dynamic-vram 必须有：图像/视频工作流共卡时靠它自动换模型
+# 进程结构：venv python 引导壳会 re-exec 给系统 Python，两个 main.py 进程属正常
+python main.py --listen 0.0.0.0 --port 8111 --cuda-device 0 --enable-dynamic-vram --disable-xformers --database-url sqlite:///<你的comfyui绝对路径>/user/comfyui_8111_gpu0.db

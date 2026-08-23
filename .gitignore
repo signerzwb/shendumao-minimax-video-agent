@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+_tmp/
+*.mp4
+*key*.txt
+*.secret
+.DS_Store
+Thumbs.db

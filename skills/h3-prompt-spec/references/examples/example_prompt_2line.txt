@@ -1,0 +1,26 @@
+﻿subject_definitions:
+<Subject 1> is Zhu Zhu / Mei Tou Nao, a shaggy blue merle border collie with silver-grey marbled patches, pale bright eyes, large upright ears, wearing a small crooked red cap, scatterbrained cheerful posture in <Picture 1>. <Subject 2> is Lao Zhang, the elderly farm owner: grey hair and a grey moustache under a straw hat, a blue-and-cream check shirt under blue overalls, brown boots, a kind confident smile in <Picture 2>. <Subject 3> is the farm stage on Christmas Eve: a wooden stage deck with a small decorated fir tree bearing a paper star, string lights and paper flowers on the fence, square hay bales, light snow falling, a big tree and a golden meadow behind in <Picture 3>. <Audio 1> is Zhu Zhu (S1); this reference audio is only a timbre anchor for Zhu Zhu's voice - it identifies the speaker and is never replayed. <Audio 2> is Lao Zhang (S2); this reference audio is only a timbre anchor for Lao Zhang's voice - it identifies the speaker and is never replayed.
+
+summary:
+[reference generation + audio reference] A 10-second horizontal 16:9 2D animated shot. By night Zhu Zhu sneaks his crooked cap to Lao Zhang to trade it away.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2]): reference_only - his identity, merle coat and crooked red cap are preserved
+<Subject 2> (appears in [Shot 1], [Shot 3]): reference_only - his identity, hat, moustache, check shirt and overalls are preserved
+<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3]): reference_only - the stage may be cropped or recomposed to fit the 16:9 frame
+<Audio 1>: timbre_reference bound to one line only - Line A in [Shot 2]; freshly synthesize Line A in this same voice, naturally timed and blended into the scene ambience; the spoken words must be exactly Line A; do not copy or reuse the reference audio directly.
+<Audio 2>: timbre_reference bound to one line only - Line B in [Shot 3]; freshly synthesize Line B in this same voice, naturally timed and blended into the scene ambience; the spoken words must be exactly Line B; do not copy or reuse the reference audio directly.
+Speaker hard rule: Line A is spoken by Zhu Zhu only, in his anchored bright high voice; Line B is spoken by Lao Zhang only, in his anchored warm gravelly voice; no other character may speak in this clip; no line is ever repeated; no extra voices.
+
+detailed_description:
+The target video uses clean mainstream Chinese 2D animation film style: cel-shaded characters with clean dark outlines, hand-painted warm countryside background with soft painterly texture, clear large shapes, expressive but not chibi. The border collie always keeps a natural four-legged dog body - the dog is never humanized, never stands upright; Zhu Zhu always keeps his small crooked red cap. Only the listed characters appear in this clip; no additional dogs, people, or animals appear. No photoreal, no 3D, no text, no watermark. The target video is a horizontal 16:9 widescreen shot; the footage stays horizontal for the whole clip; the content is never rotated by 90 degrees; do not create a vertical or portrait image.
+[Shot 1] 0.0-3.5: Scene layout: the farm stage at night, moonlight and string lights, snow falling; Zhu Zhu (S1) tiptoes over holding his crooked red cap in his mouth; Lao Zhang (S2) stands by the fir tree holding a lantern; every standing character stands firmly on the ground, nobody floats, tilts sideways, or lies across the frame. Camera: medium, tracking Zhu Zhu. Rhythm: sneaky. Lighting: cool moonlight with warm lantern glow. Cinematic feel: snow drift, cap swinging gently in the mouth.
+[Shot 2] At 00:03.500, Medium on Zhu Zhu (S1): he drops the cap into Lao Zhang's hands and whispers in his anchored bright high voice matching <Audio 1> exactly: <d>[Chinese] 老张！我想换点东西。</d> Only Zhu Zhu speaks in this shot.
+[Shot 3] At 00:07.000, Medium on Lao Zhang (S2): he looks at the cap, then at Zhu Zhu, eyes kind but serious, and says in his anchored warm, deep, slightly gravelly elderly voice matching <Audio 2> exactly: <d>[Chinese] 帽子？那可是你的命根子啊。</d> Only Lao Zhang speaks in this shot.
+Every line is spoken by its assigned speaker only, at its assigned time; each mouth closes after its line; no line is ever repeated; no additional voices. Line A belongs to Zhu Zhu; Line B belongs to Lao Zhang; no other character may speak in this clip.
+
+overall_soundscape:
+Night snowfall, lantern crackle, paws tiptoeing on the deck, the cap rustling, one distant owl. No voices other than the two lines. All listed sounds stay synchronized to their visible source.
+
+non_diegetic_music:
+A quiet wintery theme (soft strings, a lullaby feel) stays low under the dialogue.

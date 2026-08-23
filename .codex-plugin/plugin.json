@@ -1,0 +1,23 @@
+{
+  "name": "shendumao-minimax-video-agent",
+  "version": "1.0.0",
+  "description": "神都猫minimax 自动化短片制作agent v1.0 —— MiniMax H3 参考图生视频多角色对话动画短片生产线（分镜→资产→提示词→批量生成→质检→粗剪），四个阶段 skill + 本地 ComfyUI 参考配置。",
+  "author": {
+    "name": "signerzwb"
+  },
+  "license": "MIT",
+  "keywords": [
+    "minimax",
+    "h3",
+    "video-generation",
+    "animation",
+    "comfyui",
+    "short-drama",
+    "pipeline"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "神都猫minimax 自动化短片制作agent",
+    "shortDescription": "MiniMax H3 多角色对话动画短片生产线 skill 集"
+  }
+}
